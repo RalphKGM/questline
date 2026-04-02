@@ -1,0 +1,84 @@
+{
+  "id": "lto-student-permit",
+  "category": "transportation",
+  "title": "Get Your Student Permit",
+  "agency": "Land Transportation Office",
+  "tier": "archon",
+  "description": "Obtain your LTO Student Permit — the first step toward getting a full Driver's License in the Philippines.",
+  "estimated_days": 3,
+  "chapters": [
+    {
+      "title": "Medical Clearance",
+      "description": "Pass a medical examination before applying at LTO.",
+      "steps": [
+        {
+          "type": "visit_office",
+          "title": "Get Medical Certificate",
+          "description": "Visit an LTO-accredited medical clinic for your pre-licensing exam.",
+          "details": "Look for clinics near LTO offices — they are usually right outside. The exam includes vision test, color blindness test, and basic physical check. Costs around PHP 300–500. Bring one valid ID. The certificate is valid for 60 days.",
+          "action_label": "Find Accredited Clinic Near You",
+          "office_query": "LTO accredited medical clinic Philippines",
+          "documents": ["1 valid government ID", "PHP 300–500 fee"]
+        }
+      ]
+    },
+    {
+      "title": "Online Pre-Registration",
+      "description": "Book your LTO appointment through the online portal.",
+      "steps": [
+        {
+          "type": "visit_url",
+          "title": "Register on LTO LTMS Portal",
+          "description": "Create an account on the LTO Licensing and Traffic Management System.",
+          "details": "Go to the LTMS portal and create an account with your email. Once logged in, click 'Apply for Student Permit' and fill out your personal information. Choose your preferred LTO branch and schedule your appointment. Save your appointment reference number.",
+          "action_label": "Open LTO LTMS Portal",
+          "action_url": "https://ltms.lto.gov.ph"
+        },
+        {
+          "type": "fill_form",
+          "title": "Fill Out Application Form",
+          "description": "Complete the Student Permit application form online.",
+          "details": "You will need to provide: full legal name (as on PSA birth certificate), date of birth, address, contact number, and emergency contact. Upload a scanned copy of your medical certificate and valid ID.",
+          "action_label": "Fill Form on LTMS",
+          "action_url": "https://ltms.lto.gov.ph",
+          "form_fields": ["Full legal name", "Date of birth", "Address", "Contact number", "Emergency contact", "Medical certificate upload", "Valid ID upload"]
+        }
+      ]
+    },
+    {
+      "title": "Visit LTO Branch",
+      "description": "Appear at your scheduled appointment with all required documents.",
+      "steps": [
+        {
+          "type": "prepare_docs",
+          "title": "Prepare Your Documents",
+          "description": "Organize everything you need before going to LTO.",
+          "details": "Double check all documents the day before. Incomplete documents mean a wasted trip.",
+          "action_label": "Check Off Documents",
+          "documents": [
+            "Original + photocopy of PSA Birth Certificate",
+            "Original + photocopy of 1 valid government ID",
+            "Original Medical Certificate (from LTO-accredited clinic)",
+            "Printed appointment confirmation from LTMS"
+          ]
+        },
+        {
+          "type": "visit_office",
+          "title": "Appear at LTO Branch",
+          "description": "Go to your chosen LTO branch on your scheduled date.",
+          "details": "Arrive early — LTO branches open at 8AM and queues fill fast. Present your documents at the encoding window. You will then proceed to: (1) Document verification, (2) Payment window — PHP 285 for the permit fee, (3) Photo and biometrics capture, (4) Release of Student Permit (usually same day).",
+          "action_label": "Find My LTO Branch",
+          "office_query": "LTO Land Transportation Office branch Philippines",
+          "documents": ["All prepared documents", "PHP 285 permit fee (bring exact change or card if available)"]
+        }
+      ]
+    }
+  ],
+  "reward": {
+    "title": "LTO Student Permit",
+    "description": "Your official Student Permit — allows supervised driving practice. Valid for 1 year. Required before applying for a Non-Professional or Professional Driver's License.",
+    "icon": "car",
+    "type": "permit"
+  },
+  "keywords": ["lto", "student permit", "driver's license", "driving license", "ltms", "license", "driving"]
+}

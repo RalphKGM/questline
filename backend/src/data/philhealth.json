@@ -1,0 +1,88 @@
+{
+  "id": "philhealth-registration",
+  "category": "health_insurance",
+  "title": "Register for PhilHealth",
+  "agency": "Philippine Health Insurance Corporation",
+  "tier": "story",
+  "description": "Register as a PhilHealth member to access national health insurance benefits for you and your dependents.",
+  "estimated_days": 14,
+  "chapters": [
+    {
+      "title": "Know Your Membership Type",
+      "description": "Identify which PhilHealth membership category applies to you.",
+      "steps": [
+        {
+          "type": "prepare_docs",
+          "title": "Determine Your Category",
+          "description": "PhilHealth has different registration forms depending on employment status.",
+          "details": "Employed (private/government): Your employer should register you — check with HR. Self-employed / freelancer: Register as voluntary member. Indigent / sponsored: Covered by government programs. OFW: Register under Overseas Filipino Worker program. For this quest, we cover self-employed / individual voluntary registration.",
+          "action_label": "Got It, I'm Self-Employed / Individual",
+          "documents": ["Valid government ID", "PSA Birth Certificate (for new registrants)"]
+        }
+      ]
+    },
+    {
+      "title": "Online Registration",
+      "description": "Register your PhilHealth membership online.",
+      "steps": [
+        {
+          "type": "visit_url",
+          "title": "Access PhilHealth Member Portal",
+          "description": "Register on the PhilHealth online portal.",
+          "details": "Go to the PhilHealth portal and look for 'Online Registration for Direct Contributors'. Select your membership type (self-employed, professional, etc.) and fill in your personal information. You will receive a PhilHealth Identification Number (PIN) via email after submission.",
+          "action_label": "Open PhilHealth Portal",
+          "action_url": "https://www.philhealth.gov.ph"
+        },
+        {
+          "type": "fill_form",
+          "title": "Fill Out PMRF Form",
+          "description": "Complete the PhilHealth Member Registration Form (PMRF).",
+          "details": "The PMRF can be filled online or downloaded and printed. Required fields: full legal name, date and place of birth, sex, civil status, address, contact info, income details (for self-employed), and dependent information. List dependents (spouse, children) to include them in your coverage.",
+          "action_label": "Fill PMRF Online",
+          "action_url": "https://www.philhealth.gov.ph",
+          "form_fields": ["Full name", "Date and place of birth", "Sex", "Civil status", "Complete address", "Contact number and email", "TIN (if available)", "Membership type", "Monthly income", "Dependent information (names, dates of birth, relationship)"]
+        }
+      ]
+    },
+    {
+      "title": "Submit and Pay",
+      "description": "Submit your application and make your first contribution.",
+      "steps": [
+        {
+          "type": "visit_office",
+          "title": "Submit at PhilHealth Office (if required)",
+          "description": "Some applications require in-person submission for verification.",
+          "details": "Bring your filled PMRF with all supporting documents. The PhilHealth officer will verify and process your registration. You will receive your PhilHealth Number (PHN) on the same day or within a few days.",
+          "action_label": "Find Nearest PhilHealth Office",
+          "office_query": "PhilHealth office Philippines",
+          "documents": ["Filled PMRF form", "PSA Birth Certificate (original + photocopy)", "Valid government ID (original + photocopy)", "For self-employed: any proof of business or income"]
+        },
+        {
+          "type": "visit_url",
+          "title": "Pay Your First Contribution",
+          "description": "Make your initial PhilHealth contribution to activate your membership.",
+          "details": "Monthly contribution for self-employed: 5% of income, minimum PHP 500/month. Pay via GCash, payment centers (Bayad, SM Bills), or accredited banks using your PhilHealth number as reference. Keep all receipts as proof of contribution.",
+          "action_label": "Pay via Partner Channels",
+          "action_url": "https://www.philhealth.gov.ph/payments/"
+        },
+        {
+          "type": "wait",
+          "title": "Wait for PhilHealth Card",
+          "description": "Your PhilHealth card will be delivered to your registered address.",
+          "details": "Physical PhilHealth cards are sent by mail within 2–4 weeks. While waiting, you can use your PhilHealth number for transactions. Download the PhilHealth app to access your digital card and contribution record.",
+          "action_label": "Track via PhilHealth Portal",
+          "action_url": "https://www.philhealth.gov.ph",
+          "wait_days_min": 10,
+          "wait_days_max": 30
+        }
+      ]
+    }
+  ],
+  "reward": {
+    "title": "PhilHealth Membership",
+    "description": "Active PhilHealth membership covering hospitalization, medical procedures, and outpatient care for you and your dependents.",
+    "icon": "heart-pulse",
+    "type": "registration"
+  },
+  "keywords": ["philhealth", "health insurance", "phic", "philhealth id", "philhealth registration", "health coverage", "healthcare"]
+}

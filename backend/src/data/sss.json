@@ -1,0 +1,101 @@
+{
+  "id": "sss-id",
+  "category": "social_security",
+  "title": "Get Your SSS ID (UMID)",
+  "agency": "Social Security System",
+  "tier": "archon",
+  "description": "Obtain your Unified Multi-Purpose ID (UMID) from SSS — your primary social security identification in the Philippines.",
+  "estimated_days": 30,
+  "chapters": [
+    {
+      "title": "Prepare Your Arsenal",
+      "description": "Gather all required documents before heading to SSS.",
+      "steps": [
+        {
+          "type": "prepare_docs",
+          "title": "Gather Primary IDs",
+          "description": "Collect at least one government-issued primary ID or two secondary IDs.",
+          "details": "Primary IDs accepted: Passport, Driver's License, PRC ID, Voter's ID, PhilHealth ID, Postal ID. If none, bring two secondary IDs such as school ID, barangay clearance, or NSO birth certificate.",
+          "action_label": "Mark as Gathered",
+          "documents": ["Passport OR Driver's License OR any primary government ID", "1x1 or 2x2 ID photo (optional but recommended)", "Proof of address if not on ID"]
+        },
+        {
+          "type": "visit_url",
+          "title": "Check if You Have an SS Number",
+          "description": "Verify if you already have an existing SSS number before registering.",
+          "details": "Visit the SSS portal and use the SS Number inquiry tool. If you already have an SS number, proceed to UMID application. If not, you need to register first.",
+          "action_label": "Open SSS Portal",
+          "action_url": "https://www.sss.gov.ph"
+        }
+      ]
+    },
+    {
+      "title": "Register Online",
+      "description": "Create your My.SSS account and fill out the membership form.",
+      "steps": [
+        {
+          "type": "visit_url",
+          "title": "Create My.SSS Account",
+          "description": "Register on the SSS member portal to access online services.",
+          "details": "Go to My.SSS portal and click 'Not yet registered?'. Fill in your SS Number, date of birth, and email. You will receive a verification email — confirm it before proceeding.",
+          "action_label": "Go to My.SSS",
+          "action_url": "https://member.sss.gov.ph/members"
+        },
+        {
+          "type": "fill_form",
+          "title": "Submit E-1 / E-6 Form Online",
+          "description": "Fill out the Personal Record (E-1) form for new members or E-6 for updates.",
+          "details": "Log in to My.SSS. Navigate to 'Member Info' > 'Update Personal Information'. Fill out all fields accurately — name must match your birth certificate exactly. Upload a clear photo of your ID.",
+          "action_label": "Fill Out Form",
+          "action_url": "https://member.sss.gov.ph/members",
+          "form_fields": ["Full legal name", "Date of birth", "Civil status", "Citizenship", "Contact number", "Email address", "Present and permanent address", "Employment information"]
+        }
+      ]
+    },
+    {
+      "title": "Visit the Branch",
+      "description": "Head to the nearest SSS branch to file your UMID application in person.",
+      "steps": [
+        {
+          "type": "visit_office",
+          "title": "Go to Nearest SSS Branch",
+          "description": "Visit an SSS branch to submit your UMID application and biometrics.",
+          "details": "Bring your original IDs and photocopies. Look for the UMID application counter. Get a queue number and wait for your turn. The officer will take your photo, signature, and fingerprints on-site. This is mandatory — it cannot be done online.",
+          "action_label": "Find Nearest SSS Branch",
+          "office_query": "SSS Social Security System branch Philippines"
+        },
+        {
+          "type": "fill_form",
+          "title": "Submit UMID Application Form",
+          "description": "Fill out the UMID Card Application Form at the branch.",
+          "details": "The form is available at the SSS branch. Fill it out in block letters using black ink. Double-check your name spelling, SS Number, and contact details. The officer will review your documents and encode your application.",
+          "action_label": "Mark as Submitted",
+          "form_fields": ["SS Number", "Full name (as on birth certificate)", "Date and place of birth", "Address", "Contact number", "Signature"]
+        }
+      ]
+    },
+    {
+      "title": "Wait for Delivery",
+      "description": "Your UMID card will be processed and mailed to your registered address.",
+      "steps": [
+        {
+          "type": "wait",
+          "title": "Card Processing and Delivery",
+          "description": "SSS processes your UMID and ships it to your address.",
+          "details": "UMID cards are processed centrally and delivered by PhilPost. Track your card status via My.SSS portal under 'UMID Card Tracking'. If your card does not arrive after 30 days, visit your branch with your transaction slip to follow up.",
+          "action_label": "Track Card Status",
+          "action_url": "https://member.sss.gov.ph/members",
+          "wait_days_min": 20,
+          "wait_days_max": 45
+        }
+      ]
+    }
+  ],
+  "reward": {
+    "title": "UMID Card",
+    "description": "Your Unified Multi-Purpose ID — accepted as a primary government ID nationwide. Linked to SSS, PhilHealth, Pag-IBIG, and GSIS.",
+    "icon": "id-card",
+    "type": "id"
+  },
+  "keywords": ["sss", "umid", "social security", "sss id", "unified id", "sss number", "ss number"]
+}

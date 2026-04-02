@@ -1,0 +1,92 @@
+{
+  "id": "nbi-clearance",
+  "category": "clearance",
+  "title": "Get NBI Clearance",
+  "agency": "National Bureau of Investigation",
+  "tier": "story",
+  "description": "Obtain your NBI Clearance — required for employment, travel, and many government transactions in the Philippines.",
+  "estimated_days": 7,
+  "chapters": [
+    {
+      "title": "Online Registration",
+      "description": "Register and pay on the NBI Clearance portal.",
+      "steps": [
+        {
+          "type": "visit_url",
+          "title": "Register on NBI Clearance Portal",
+          "description": "Create your account on the official NBI Clearance website.",
+          "details": "Go to the NBI Clearance portal and click 'Register'. Fill in your personal details exactly as they appear on your primary ID. Choose the purpose of clearance (employment, travel, etc.) — this affects the fee.",
+          "action_label": "Open NBI Portal",
+          "action_url": "https://clearance.nbi.gov.ph"
+        },
+        {
+          "type": "fill_form",
+          "title": "Fill Out Application",
+          "description": "Complete your personal information and choose an appointment.",
+          "details": "Fill in all required fields: full name, date of birth, place of birth, address, civil status, and contact info. Select your preferred NBI branch and appointment date and time slot.",
+          "action_label": "Fill Application Form",
+          "action_url": "https://clearance.nbi.gov.ph",
+          "form_fields": ["Full legal name", "Date of birth", "Place of birth", "Permanent address", "Civil status", "Contact number", "Email address", "Purpose of clearance", "Preferred branch", "Appointment date and time"]
+        },
+        {
+          "type": "visit_url",
+          "title": "Pay the Clearance Fee",
+          "description": "Pay online via the available payment channels.",
+          "details": "NBI Clearance fee is PHP 130 for regular (plus convenience fee depending on payment method). Payment options include GCash, PayMaya, Bayad Center, 7-Eleven, MLhuillier, and online banking. After payment, save or screenshot your reference number and payment receipt.",
+          "action_label": "Pay via Payment Portal",
+          "action_url": "https://clearance.nbi.gov.ph"
+        }
+      ]
+    },
+    {
+      "title": "Appear at NBI Office",
+      "description": "Go to the NBI branch on your scheduled date for biometrics.",
+      "steps": [
+        {
+          "type": "prepare_docs",
+          "title": "Prepare Your Documents",
+          "description": "Bring the correct IDs and your payment receipt.",
+          "details": "You need at least one original primary ID and a photocopy. Bring your printed or screenshot appointment confirmation and payment receipt.",
+          "action_label": "Mark as Ready",
+          "documents": [
+            "1 original primary government ID (Passport, Driver's License, UMID, etc.)",
+            "Photocopy of that ID",
+            "Appointment confirmation (printed or screenshot)",
+            "Payment receipt"
+          ]
+        },
+        {
+          "type": "visit_office",
+          "title": "Biometrics at NBI Branch",
+          "description": "Present your documents and have your photo and fingerprints taken.",
+          "details": "Arrive a few minutes before your appointment. Proceed to the verification counter and present your documents. You will then proceed to the biometrics station for photo and fingerprint capture. If there are no 'hits' (records matching your name in the criminal database), your clearance is printed same day.",
+          "action_label": "Find NBI Branch Near You",
+          "office_query": "NBI National Bureau of Investigation clearance center Philippines"
+        }
+      ]
+    },
+    {
+      "title": "Receive Your Clearance",
+      "description": "Claim your printed NBI Clearance.",
+      "steps": [
+        {
+          "type": "wait",
+          "title": "Wait for Quality Check (if with Hit)",
+          "description": "If your name matches a record, additional verification is required.",
+          "details": "A 'hit' does not mean you have a criminal record — common names may match multiple people. You will be asked to return after 1–2 weeks for a clearance with remarks, or a cleared certificate after investigation. If no hit, you receive your clearance on the same day.",
+          "action_label": "Track Application",
+          "action_url": "https://clearance.nbi.gov.ph",
+          "wait_days_min": 0,
+          "wait_days_max": 15
+        }
+      ]
+    }
+  ],
+  "reward": {
+    "title": "NBI Clearance",
+    "description": "Official NBI Clearance valid for 1 year. Required for job applications, visa processing, and government transactions.",
+    "icon": "shield-check",
+    "type": "clearance"
+  },
+  "keywords": ["nbi", "clearance", "nbi clearance", "background check", "police clearance", "nbi certificate"]
+}

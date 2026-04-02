@@ -1,0 +1,65 @@
+{
+  "id": "psa-birth-certificate",
+  "category": "civil_registry",
+  "title": "Get PSA Birth Certificate",
+  "agency": "Philippine Statistics Authority",
+  "tier": "world",
+  "description": "Obtain your PSA-certified Birth Certificate — the most fundamental document required for almost all government transactions.",
+  "estimated_days": 5,
+  "chapters": [
+    {
+      "title": "Order Online",
+      "description": "Request your birth certificate via the PSA Serbilis portal.",
+      "steps": [
+        {
+          "type": "visit_url",
+          "title": "Go to PSA Serbilis or PSAHelpline",
+          "description": "Order your birth certificate online for delivery or pick-up.",
+          "details": "PSA offers two online ordering channels: (1) PSA Serbilis at serbilis.psa.gov.ph — for delivery to your address. (2) PSAHelpline at psahelpline.ph — also delivers nationwide. Choose one. Delivery fee applies on top of the certificate fee. Alternatively, you can walk in at any PSA outlet.",
+          "action_label": "Open PSA Serbilis",
+          "action_url": "https://serbilis.psa.gov.ph"
+        },
+        {
+          "type": "fill_form",
+          "title": "Fill Out the Order Form",
+          "description": "Provide your personal details to locate your civil registry record.",
+          "details": "You will need to provide: full name at birth, date of birth, place of birth (municipality/city and province), mother's full maiden name, and father's full name. Accuracy is critical — errors will delay processing. Choose the number of copies (usually 1–2 copies suffice).",
+          "action_label": "Fill Order Form",
+          "action_url": "https://serbilis.psa.gov.ph",
+          "form_fields": ["Full name at birth", "Date of birth", "Place of birth (city/municipality and province)", "Mother's full maiden name", "Father's full name", "Number of copies needed", "Delivery address"]
+        },
+        {
+          "type": "visit_url",
+          "title": "Pay for Your Order",
+          "description": "Pay the certificate and delivery fees online.",
+          "details": "Fee per copy: PHP 365 (includes delivery). Payment via GCash, credit/debit card, PayMaya, or over-the-counter at payment partners. You will receive an order reference number and transaction ID after payment — save these.",
+          "action_label": "Complete Payment",
+          "action_url": "https://serbilis.psa.gov.ph"
+        }
+      ]
+    },
+    {
+      "title": "Receive Certificate",
+      "description": "Wait for your PSA birth certificate to arrive.",
+      "steps": [
+        {
+          "type": "wait",
+          "title": "Wait for Delivery",
+          "description": "PSA processes and delivers your certificate.",
+          "details": "Standard delivery takes 3–5 business days within Metro Manila, 5–8 days for provincial addresses. Track your order at the Serbilis portal using your reference number. If you chose walk-in at a PSA outlet, processing is same day to 1 business day.",
+          "action_label": "Track My Order",
+          "action_url": "https://serbilis.psa.gov.ph",
+          "wait_days_min": 3,
+          "wait_days_max": 10
+        }
+      ]
+    }
+  ],
+  "reward": {
+    "title": "PSA Birth Certificate",
+    "description": "PSA-certified copy of your birth certificate — required for passport, SSS, PhilHealth, Pag-IBIG, school enrollment, and marriage applications.",
+    "icon": "file-text",
+    "type": "document"
+  },
+  "keywords": ["psa", "birth certificate", "nso", "nso birth certificate", "psa certificate", "civil registry", "birth cert"]
+}
