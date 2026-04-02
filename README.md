@@ -23,10 +23,11 @@ A Genshin Impact-inspired tracker app that gamifies Philippine government docume
 ## App Setup
 
 ```bash
+cd backend
+npm install
+cd ..
 cd app
 npm install
-cp .env.example .env
-# Fill in your Supabase anon key and API URL
 npx expo start
 ```
 
